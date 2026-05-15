@@ -1,0 +1,3 @@
+FaceRecognitionService/models/models/
+*.onnx
+*.zip
